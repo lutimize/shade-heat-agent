@@ -1,0 +1,49 @@
+{
+  "_note": "Fictional demo site. Names, phone numbers and ID numbers below are invented and exist only to show that Shade never sends them anywhere.",
+  "name": "Site A - residential tower, Dubai Marina (fictional demo)",
+  "lat": 25.0657,
+  "lon": 55.1713,
+  "permitted_hours": ["05:00", "22:00"],
+  "company_policy": {
+    "_note": "Example values. Each company's HSE lead sets these; Shade enforces whatever is set here.",
+    "max_effective_heat_index_f": {"heavy": 112, "moderate": 118, "light": 124},
+    "controls_by_band": {
+      "Lower risk": ["Drink water regularly."],
+      "Caution": ["Drink water regularly.", "Rest in the shaded area when you need to."],
+      "Extreme Caution": ["Drink a cup of water every 15-20 minutes, even if not thirsty.", "Take the scheduled shade break each hour.", "Work in pairs and check on each other."],
+      "Danger": ["Drink a cup of water every 15-20 minutes, even if not thirsty.", "Take the scheduled shade break each hour.", "Work in pairs and check on each other.", "Supervisor checks every worker at each break."],
+      "Extreme Danger": ["Stop heavy work. Only HSE-approved tasks continue, with rotation and a first-aider present."]
+    }
+  },
+  "crews": [
+    {"code": "C1", "trade": "Concrete"},
+    {"code": "C2", "trade": "Steel fixing"},
+    {"code": "C3", "trade": "Facade and roofing"},
+    {"code": "C4", "trade": "Interior finishing"}
+  ],
+  "roster": [
+    {"crew": "C1", "name": "Ravi Kumar", "phone": "+971 50 000 0101", "id_number": "784-1990-0000001-1"},
+    {"crew": "C1", "name": "Arjun Nair", "phone": "+971 50 000 0102", "id_number": "784-1988-0000002-2"},
+    {"crew": "C1", "name": "Bilal Khan", "phone": "+971 50 000 0103", "id_number": "784-1992-0000003-3"},
+    {"crew": "C1", "name": "Joseph Mathew", "phone": "+971 50 000 0104", "id_number": "784-1985-0000004-4"},
+    {"crew": "C1", "name": "Sanjay Das", "phone": "+971 50 000 0105", "id_number": "784-1994-0000005-5"},
+    {"crew": "C1", "name": "Imran Ali", "phone": "+971 50 000 0106", "id_number": "784-1991-0000006-6"},
+    {"crew": "C2", "name": "Ramesh Thapa", "phone": "+971 50 000 0201", "id_number": "784-1987-0000007-7"},
+    {"crew": "C2", "name": "Mohammed Rafiq", "phone": "+971 50 000 0202", "id_number": "784-1993-0000008-8"},
+    {"crew": "C2", "name": "Anil Shrestha", "phone": "+971 50 000 0203", "id_number": "784-1990-0000009-9"},
+    {"crew": "C2", "name": "Faisal Ahmed", "phone": "+971 50 000 0204", "id_number": "784-1989-0000010-0"},
+    {"crew": "C3", "name": "Juan Santos", "phone": "+971 50 000 0301", "id_number": "784-1986-0000011-1"},
+    {"crew": "C3", "name": "Mark Reyes", "phone": "+971 50 000 0302", "id_number": "784-1995-0000012-2"},
+    {"crew": "C3", "name": "Tariq Hussain", "phone": "+971 50 000 0303", "id_number": "784-1984-0000013-3"},
+    {"crew": "C4", "name": "Suresh Pillai", "phone": "+971 50 000 0401", "id_number": "784-1983-0000014-4"},
+    {"crew": "C4", "name": "Kamal Hossain", "phone": "+971 50 000 0402", "id_number": "784-1996-0000015-5"}
+  ],
+  "tasks": [
+    {"id": "T1", "title": "Concrete pour, level 14 slab", "crew": "C1", "effort": "heavy", "exposure": "sun", "hours": 5, "preferred_start": "09:00", "splittable": false, "priority": 1, "exemption": "uninterruptible_technical"},
+    {"id": "T2", "title": "Rebar tying, level 15", "crew": "C2", "effort": "heavy", "exposure": "sun", "hours": 4, "preferred_start": "10:00", "splittable": true, "priority": 2},
+    {"id": "T6", "title": "Roof waterproofing membrane", "crew": "C3", "effort": "heavy", "exposure": "sun", "hours": 3, "preferred_start": "11:00", "splittable": false, "priority": 2},
+    {"id": "T3", "title": "Facade panel installation", "crew": "C3", "effort": "moderate", "exposure": "sun", "hours": 3, "preferred_start": "13:00", "splittable": true, "priority": 3},
+    {"id": "T5", "title": "Material handling and site cleanup", "crew": "C2", "effort": "moderate", "exposure": "sun", "hours": 2, "preferred_start": "15:00", "splittable": true, "priority": 4},
+    {"id": "T4", "title": "Drywall, levels 3-4 (indoors)", "crew": "C4", "effort": "light", "exposure": "shade", "hours": 6, "preferred_start": "08:00", "splittable": false, "priority": 4}
+  ]
+}

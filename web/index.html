@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shade - heat-safe work planning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><strong>Shade</strong><span class="muted">heat-safe work planning agent</span></div>
+  <div class="site" id="site">Loading site</div>
+</header>
+
+<main class="wrap">
+  <section class="goal">
+    <label for="goal">Goal for the agent</label>
+    <textarea id="goal" rows="2"></textarea>
+    <div class="actions">
+      <button id="run" class="primary" type="button">Run agent</button>
+      <button id="runClaude" type="button" title="Needs ANTHROPIC_API_KEY on the server">Run with Claude</button>
+      <button id="replay" type="button" hidden>Replay recorded Claude run</button>
+      <span id="status" class="muted" role="status"></span>
+    </div>
+  </section>
+
+  <section class="kpis" id="kpis" aria-live="polite"></section>
+
+  <section class="grid">
+    <div class="col-main">
+      <h2>Plan for <span id="dayLabel"></span></h2>
+      <p class="legend" id="legend"></p>
+      <div id="timeline" class="timeline"><p class="empty">Run the agent to see the re-planned day.</p></div>
+      <div id="hse"></div>
+      <h2>Crew notices</h2>
+      <p class="muted small">Addressed by crew code. The roster that maps codes to people stays on this machine.</p>
+      <div id="notices" class="notices"></div>
+    </div>
+    <aside class="col-side">
+      <h2>What the agent did</h2>
+      <ol id="trace" class="trace"></ol>
+    </aside>
+  </section>
+
+  <footer class="foot small muted">
+    Heat index: NWS Rothfusz regression and NWS risk bands. Sun add-on scales the NWS "up to 15&nbsp;&deg;F in direct sunlight" with measured solar radiation (a planning assumption).
+    Legal pack: UAE midday break 2026 (MoHRE, via WAM, 8 June 2026). Weather: Open-Meteo archive, Dubai Marina, 12-13 Aug 2026. Site, crews and tasks are fictional.
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

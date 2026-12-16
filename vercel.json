@@ -1,0 +1,4 @@
+{
+  "functions": { "api/index.py": { "includeFiles": "{shade/**,data/**,web/**,out/report_claude.json}" } },
+  "rewrites": [ { "source": "/:path*", "destination": "/api/index?p=:path*" } ]
+}

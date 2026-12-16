@@ -1,0 +1,1738 @@
+{
+  "planner": "rules",
+  "goal": "Plan tomorrow's outdoor work at Site A so no crew works through the legal midday break or above our heat limits, while keeping the concrete pour on track.",
+  "site": "Site A - residential tower, Dubai Marina (fictional demo)",
+  "day": "2026-08-12",
+  "before": {
+    "worker_hours_in_midday_break": 25.5,
+    "worker_hours_over_company_limit": 74.0
+  },
+  "after": {
+    "worker_hours_in_midday_break": 0.0,
+    "worker_hours_over_company_limit": 12.0,
+    "worker_hours_over_limit_pending_hse": 12.0
+  },
+  "baseline_tasks": [
+    {
+      "task": "T1",
+      "as_written": "2026-08-12 09:00-14:00",
+      "segment": "2026-08-12 09:00-14:00",
+      "peak_effective_hi_f": 141.4,
+      "peak_effective_hi_c": 60.8,
+      "band_at_peak": "Extreme Danger",
+      "mean_effective_hi_f": 129.3,
+      "issues": [
+        "company_heat_limit",
+        "legal_midday_break"
+      ]
+    },
+    {
+      "task": "T2",
+      "as_written": "2026-08-12 10:00-14:00",
+      "segment": "2026-08-12 10:00-14:00",
+      "peak_effective_hi_f": 141.4,
+      "peak_effective_hi_c": 60.8,
+      "band_at_peak": "Extreme Danger",
+      "mean_effective_hi_f": 131.7,
+      "issues": [
+        "company_heat_limit",
+        "legal_midday_break"
+      ]
+    },
+    {
+      "task": "T6",
+      "as_written": "2026-08-12 11:00-14:00",
+      "segment": "2026-08-12 11:00-14:00",
+      "peak_effective_hi_f": 141.4,
+      "peak_effective_hi_c": 60.8,
+      "band_at_peak": "Extreme Danger",
+      "mean_effective_hi_f": 134.3,
+      "issues": [
+        "company_heat_limit",
+        "legal_midday_break"
+      ]
+    },
+    {
+      "task": "T3",
+      "as_written": "2026-08-12 13:00-16:00",
+      "segment": "2026-08-12 13:00-16:00",
+      "peak_effective_hi_f": 141.4,
+      "peak_effective_hi_c": 60.8,
+      "band_at_peak": "Extreme Danger",
+      "mean_effective_hi_f": 135.9,
+      "issues": [
+        "company_heat_limit",
+        "legal_midday_break"
+      ]
+    },
+    {
+      "task": "T5",
+      "as_written": "2026-08-12 15:00-17:00",
+      "segment": "2026-08-12 15:00-17:00",
+      "peak_effective_hi_f": 133.9,
+      "peak_effective_hi_c": 56.6,
+      "band_at_peak": "Extreme Danger",
+      "mean_effective_hi_f": 132.5,
+      "issues": [
+        "company_heat_limit"
+      ]
+    },
+    {
+      "task": "T4",
+      "as_written": "2026-08-12 08:00-14:00",
+      "segment": "2026-08-12 08:00-14:00",
+      "peak_effective_hi_f": 126.5,
+      "peak_effective_hi_c": 52.5,
+      "band_at_peak": "Extreme Danger",
+      "mean_effective_hi_f": 114.1,
+      "issues": [
+        "company_heat_limit"
+      ]
+    }
+  ],
+  "plan": [
+    {
+      "task": "T1",
+      "title": "Concrete pour, level 14 slab",
+      "crew": "C1",
+      "effort": "heavy",
+      "exposure": "sun",
+      "status": "pending_hse",
+      "segments": [
+        [
+          10,
+          10
+        ]
+      ],
+      "when": [
+        "2026-08-12 05:00-10:00"
+      ]
+    },
+    {
+      "task": "T2",
+      "title": "Rebar tying, level 15",
+      "crew": "C2",
+      "effort": "heavy",
+      "exposure": "sun",
+      "status": "moved_to_next_day",
+      "segments": [
+        [
+          58,
+          8
+        ]
+      ],
+      "when": [
+        "2026-08-13 05:00-09:00"
+      ]
+    },
+    {
+      "task": "T6",
+      "title": "Roof waterproofing membrane",
+      "crew": "C3",
+      "effort": "heavy",
+      "exposure": "sun",
+      "status": "scheduled",
+      "segments": [
+        [
+          10,
+          6
+        ]
+      ],
+      "when": [
+        "2026-08-12 05:00-08:00"
+      ]
+    },
+    {
+      "task": "T3",
+      "title": "Facade panel installation",
+      "crew": "C3",
+      "effort": "moderate",
+      "exposure": "sun",
+      "status": "moved_to_next_day",
+      "segments": [
+        [
+          58,
+          6
+        ]
+      ],
+      "when": [
+        "2026-08-13 05:00-08:00"
+      ]
+    },
+    {
+      "task": "T5",
+      "title": "Material handling and site cleanup",
+      "crew": "C2",
+      "effort": "moderate",
+      "exposure": "sun",
+      "status": "scheduled",
+      "segments": [
+        [
+          10,
+          4
+        ]
+      ],
+      "when": [
+        "2026-08-12 05:00-07:00"
+      ]
+    },
+    {
+      "task": "T4",
+      "title": "Drywall, levels 3-4 (indoors)",
+      "crew": "C4",
+      "effort": "light",
+      "exposure": "shade",
+      "status": "scheduled",
+      "segments": [
+        [
+          10,
+          12
+        ]
+      ],
+      "when": [
+        "2026-08-12 05:00-11:00"
+      ]
+    }
+  ],
+  "hse_requests": [
+    {
+      "task": "T1",
+      "title": "Concrete pour, level 14 slab",
+      "crew": "C1",
+      "kind": "limit_override",
+      "reason": "No slot within the company heat limit fits this uninterruptible task.",
+      "exemption_claimed": "Work that must continue uninterrupted for technical reasons (e.g. asphalt laying, concrete pouring where interruption or postponement is not feasible)",
+      "proposal": {
+        "segments": [
+          [
+            10,
+            10
+          ]
+        ],
+        "segment": "2026-08-12 05:00-10:00",
+        "peak_effective_hi_f": 119.8,
+        "peak_effective_hi_c": 48.8,
+        "band_at_peak": "Danger",
+        "mean_effective_hi_f": 109.1,
+        "limit_f": 112,
+        "exceeds_limit_by_f": 7.8
+      },
+      "status": "pending",
+      "controls_if_approved": [
+        "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+        "Take the scheduled shade break each hour.",
+        "Work in pairs and check on each other.",
+        "Supervisor checks every worker at each break.",
+        "Shaded areas during breaks and during exempted work",
+        "Cooling equipment such as fans",
+        "Adequate drinking water",
+        "Hydration supplements including salts (locally approved products)",
+        "Comfort facilities and first-aid equipment at the site"
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "crew": "C1",
+      "text": "Crew C1: work plan from Shade\n- 2026-08-12 05:00-10:00: Concrete pour, level 14 slab (waiting for HSE approval). Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+      "items": [
+        {
+          "task": "Concrete pour, level 14 slab",
+          "when": "2026-08-12 05:00-10:00",
+          "status": "pending_hse",
+          "heat_band_at_peak": "Danger",
+          "controls": [
+            "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+            "Take the scheduled shade break each hour.",
+            "Work in pairs and check on each other.",
+            "Supervisor checks every worker at each break."
+          ]
+        }
+      ]
+    },
+    {
+      "crew": "C2",
+      "text": "Crew C2: work plan from Shade\n- 2026-08-12 05:00-07:00: Material handling and site cleanup. Heat band: Extreme Caution.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n- 2026-08-13 05:00-09:00: Rebar tying, level 15. Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+      "items": [
+        {
+          "task": "Material handling and site cleanup",
+          "when": "2026-08-12 05:00-07:00",
+          "status": "scheduled",
+          "heat_band_at_peak": "Extreme Caution",
+          "controls": [
+            "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+            "Take the scheduled shade break each hour.",
+            "Work in pairs and check on each other."
+          ]
+        },
+        {
+          "task": "Rebar tying, level 15",
+          "when": "2026-08-13 05:00-09:00",
+          "status": "moved_to_next_day",
+          "heat_band_at_peak": "Danger",
+          "controls": [
+            "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+            "Take the scheduled shade break each hour.",
+            "Work in pairs and check on each other.",
+            "Supervisor checks every worker at each break."
+          ]
+        }
+      ]
+    },
+    {
+      "crew": "C3",
+      "text": "Crew C3: work plan from Shade\n- 2026-08-12 05:00-08:00: Roof waterproofing membrane. Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\n- 2026-08-13 05:00-08:00: Facade panel installation. Heat band: Extreme Caution.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+      "items": [
+        {
+          "task": "Roof waterproofing membrane",
+          "when": "2026-08-12 05:00-08:00",
+          "status": "scheduled",
+          "heat_band_at_peak": "Danger",
+          "controls": [
+            "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+            "Take the scheduled shade break each hour.",
+            "Work in pairs and check on each other.",
+            "Supervisor checks every worker at each break."
+          ]
+        },
+        {
+          "task": "Facade panel installation",
+          "when": "2026-08-13 05:00-08:00",
+          "status": "moved_to_next_day",
+          "heat_band_at_peak": "Extreme Caution",
+          "controls": [
+            "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+            "Take the scheduled shade break each hour.",
+            "Work in pairs and check on each other."
+          ]
+        }
+      ]
+    },
+    {
+      "crew": "C4",
+      "text": "Crew C4: work plan from Shade\n- 2026-08-12 05:00-11:00: Drywall, levels 3-4 (indoors). Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+      "items": [
+        {
+          "task": "Drywall, levels 3-4 (indoors)",
+          "when": "2026-08-12 05:00-11:00",
+          "status": "scheduled",
+          "heat_band_at_peak": "Danger",
+          "controls": [
+            "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+            "Take the scheduled shade break each hour.",
+            "Work in pairs and check on each other.",
+            "Supervisor checks every worker at each break."
+          ]
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "ok": true,
+    "violations": [],
+    "unplanned": []
+  },
+  "outlook": {
+    "day": "2026-08-12",
+    "hourly": [
+      {
+        "hour": "00:00",
+        "temp_c": 33.7,
+        "rh": 70,
+        "hi_shade_f": 114,
+        "hi_sun_f": 114,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "01:00",
+        "temp_c": 33.1,
+        "rh": 75,
+        "hi_shade_f": 115,
+        "hi_sun_f": 115,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "02:00",
+        "temp_c": 32.6,
+        "rh": 80,
+        "hi_shade_f": 116,
+        "hi_sun_f": 116,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "03:00",
+        "temp_c": 32.1,
+        "rh": 82,
+        "hi_shade_f": 114,
+        "hi_sun_f": 114,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "04:00",
+        "temp_c": 31.9,
+        "rh": 75,
+        "hi_shade_f": 108,
+        "hi_sun_f": 108,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "05:00",
+        "temp_c": 31.4,
+        "rh": 71,
+        "hi_shade_f": 102,
+        "hi_sun_f": 102,
+        "band_shade": "Extreme Caution",
+        "band_sun": "Extreme Caution"
+      },
+      {
+        "hour": "06:00",
+        "temp_c": 31.3,
+        "rh": 68,
+        "hi_shade_f": 100,
+        "hi_sun_f": 101,
+        "band_shade": "Extreme Caution",
+        "band_sun": "Extreme Caution"
+      },
+      {
+        "hour": "07:00",
+        "temp_c": 32.5,
+        "rh": 64,
+        "hi_shade_f": 103,
+        "hi_sun_f": 108,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "08:00",
+        "temp_c": 34.8,
+        "rh": 54,
+        "hi_shade_f": 107,
+        "hi_sun_f": 115,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "09:00",
+        "temp_c": 36.9,
+        "rh": 44,
+        "hi_shade_f": 109,
+        "hi_sun_f": 120,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "10:00",
+        "temp_c": 38.5,
+        "rh": 38,
+        "hi_shade_f": 110,
+        "hi_sun_f": 124,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "11:00",
+        "temp_c": 39.7,
+        "rh": 35,
+        "hi_shade_f": 113,
+        "hi_sun_f": 128,
+        "band_shade": "Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "12:00",
+        "temp_c": 40.0,
+        "rh": 40,
+        "hi_shade_f": 119,
+        "hi_sun_f": 134,
+        "band_shade": "Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "13:00",
+        "temp_c": 39.3,
+        "rh": 50,
+        "hi_shade_f": 126,
+        "hi_sun_f": 141,
+        "band_shade": "Extreme Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "14:00",
+        "temp_c": 39.2,
+        "rh": 47,
+        "hi_shade_f": 122,
+        "hi_sun_f": 135,
+        "band_shade": "Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "15:00",
+        "temp_c": 39.0,
+        "rh": 47,
+        "hi_shade_f": 122,
+        "hi_sun_f": 131,
+        "band_shade": "Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "16:00",
+        "temp_c": 37.8,
+        "rh": 58,
+        "hi_shade_f": 127,
+        "hi_sun_f": 134,
+        "band_shade": "Extreme Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "17:00",
+        "temp_c": 36.9,
+        "rh": 62,
+        "hi_shade_f": 126,
+        "hi_sun_f": 130,
+        "band_shade": "Extreme Danger",
+        "band_sun": "Extreme Danger"
+      },
+      {
+        "hour": "18:00",
+        "temp_c": 35.9,
+        "rh": 65,
+        "hi_shade_f": 123,
+        "hi_sun_f": 124,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "19:00",
+        "temp_c": 35.0,
+        "rh": 70,
+        "hi_shade_f": 123,
+        "hi_sun_f": 123,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "20:00",
+        "temp_c": 34.7,
+        "rh": 70,
+        "hi_shade_f": 121,
+        "hi_sun_f": 121,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "21:00",
+        "temp_c": 34.6,
+        "rh": 67,
+        "hi_shade_f": 117,
+        "hi_sun_f": 117,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "22:00",
+        "temp_c": 34.9,
+        "rh": 62,
+        "hi_shade_f": 114,
+        "hi_sun_f": 114,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      },
+      {
+        "hour": "23:00",
+        "temp_c": 34.3,
+        "rh": 62,
+        "hi_shade_f": 111,
+        "hi_sun_f": 111,
+        "band_shade": "Danger",
+        "band_sun": "Danger"
+      }
+    ],
+    "workable_windows": {
+      "heavy/sun": [
+        "05:00-08:00"
+      ],
+      "heavy/shade": [
+        "05:00-11:00"
+      ],
+      "moderate/sun": [
+        "05:00-09:00",
+        "21:00-22:00"
+      ],
+      "moderate/shade": [
+        "05:00-12:00",
+        "21:00-22:00"
+      ],
+      "light/sun": [
+        "05:00-10:00",
+        "18:00-22:00"
+      ],
+      "light/shade": [
+        "05:00-13:00",
+        "14:00-16:00",
+        "18:00-22:00"
+      ]
+    },
+    "method": "NWS heat index (Rothfusz) + solar add-on up to +15F (NWS: direct sun can raise HI by up to 15F)"
+  },
+  "limits": {
+    "heavy": 112,
+    "moderate": 118,
+    "light": 124
+  },
+  "legal": {
+    "day": "2026-08-12",
+    "pack": "uae-midday-break-2026",
+    "source": "https://www.wam.ae/en/article/c0memda-mohre-announces-return-occupational-heat-stress",
+    "midday_break_in_force": true,
+    "ban": "12:30-15:00 for direct-sun / open-area work",
+    "exemptions": {
+      "uninterruptible_technical": "Work that must continue uninterrupted for technical reasons (e.g. asphalt laying, concrete pouring where interruption or postponement is not feasible)",
+      "community_hazard_repair": "Work to prevent hazards or repair faults affecting the community (water supply, electricity, traffic, other essential public services)",
+      "authority_permit": "Activities requiring permits from competent government authorities due to their impact on public life and traffic"
+    },
+    "employer_duties": [
+      "Shaded areas during breaks and during exempted work",
+      "Cooling equipment such as fans",
+      "Adequate drinking water",
+      "Hydration supplements including salts (locally approved products)",
+      "Comfort facilities and first-aid equipment at the site"
+    ]
+  },
+  "privacy": {
+    "outbound_checks": 5,
+    "blocked": 0,
+    "identities_sent": 0,
+    "note": "Planner and notices use crew codes only; the roster never leaves this machine."
+  },
+  "trace": [
+    {
+      "n": 1,
+      "phase": "observe",
+      "tool": "get_site_overview",
+      "args": {},
+      "note": "Read crews and tasks (identities stay local).",
+      "result": {
+        "site": "Site A - residential tower, Dubai Marina (fictional demo)",
+        "planning_day": "2026-08-12",
+        "horizon": [
+          "2026-08-12",
+          "2026-08-13"
+        ],
+        "permitted_hours": [
+          "05:00",
+          "22:00"
+        ],
+        "crews": [
+          {
+            "crew": "C1",
+            "trade": "Concrete",
+            "headcount": 6
+          },
+          {
+            "crew": "C2",
+            "trade": "Steel fixing",
+            "headcount": 4
+          },
+          {
+            "crew": "C3",
+            "trade": "Facade and roofing",
+            "headcount": 3
+          },
+          {
+            "crew": "C4",
+            "trade": "Interior finishing",
+            "headcount": 2
+          }
+        ],
+        "company_limits_effective_heat_index_f": {
+          "heavy": 112,
+          "moderate": 118,
+          "light": 124
+        },
+        "tasks": [
+          {
+            "id": "T1",
+            "title": "Concrete pour, level 14 slab",
+            "crew": "C1",
+            "effort": "heavy",
+            "exposure": "sun",
+            "hours": 5,
+            "preferred_start": "09:00",
+            "splittable": false,
+            "priority": 1,
+            "exemption_claimed": "uninterruptible_technical"
+          },
+          {
+            "id": "T2",
+            "title": "Rebar tying, level 15",
+            "crew": "C2",
+            "effort": "heavy",
+            "exposure": "sun",
+            "hours": 4,
+            "preferred_start": "10:00",
+            "splittable": true,
+            "priority": 2
+          },
+          {
+            "id": "T6",
+            "title": "Roof waterproofing membrane",
+            "crew": "C3",
+            "effort": "heavy",
+            "exposure": "sun",
+            "hours": 3,
+            "preferred_start": "11:00",
+            "splittable": false,
+            "priority": 2
+          },
+          {
+            "id": "T3",
+            "title": "Facade panel installation",
+            "crew": "C3",
+            "effort": "moderate",
+            "exposure": "sun",
+            "hours": 3,
+            "preferred_start": "13:00",
+            "splittable": true,
+            "priority": 3
+          },
+          {
+            "id": "T5",
+            "title": "Material handling and site cleanup",
+            "crew": "C2",
+            "effort": "moderate",
+            "exposure": "sun",
+            "hours": 2,
+            "preferred_start": "15:00",
+            "splittable": true,
+            "priority": 4
+          },
+          {
+            "id": "T4",
+            "title": "Drywall, levels 3-4 (indoors)",
+            "crew": "C4",
+            "effort": "light",
+            "exposure": "shade",
+            "hours": 6,
+            "preferred_start": "08:00",
+            "splittable": false,
+            "priority": 4
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "phase": "observe",
+      "tool": "get_heat_outlook",
+      "args": {
+        "day": "2026-08-12"
+      },
+      "note": "Hourly heat index in shade and in sun.",
+      "result": {
+        "day": "2026-08-12",
+        "hourly": [
+          {
+            "hour": "00:00",
+            "temp_c": 33.7,
+            "rh": 70,
+            "hi_shade_f": 114,
+            "hi_sun_f": 114,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "01:00",
+            "temp_c": 33.1,
+            "rh": 75,
+            "hi_shade_f": 115,
+            "hi_sun_f": 115,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "02:00",
+            "temp_c": 32.6,
+            "rh": 80,
+            "hi_shade_f": 116,
+            "hi_sun_f": 116,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "03:00",
+            "temp_c": 32.1,
+            "rh": 82,
+            "hi_shade_f": 114,
+            "hi_sun_f": 114,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "04:00",
+            "temp_c": 31.9,
+            "rh": 75,
+            "hi_shade_f": 108,
+            "hi_sun_f": 108,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "05:00",
+            "temp_c": 31.4,
+            "rh": 71,
+            "hi_shade_f": 102,
+            "hi_sun_f": 102,
+            "band_shade": "Extreme Caution",
+            "band_sun": "Extreme Caution"
+          },
+          {
+            "hour": "06:00",
+            "temp_c": 31.3,
+            "rh": 68,
+            "hi_shade_f": 100,
+            "hi_sun_f": 101,
+            "band_shade": "Extreme Caution",
+            "band_sun": "Extreme Caution"
+          },
+          {
+            "hour": "07:00",
+            "temp_c": 32.5,
+            "rh": 64,
+            "hi_shade_f": 103,
+            "hi_sun_f": 108,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "08:00",
+            "temp_c": 34.8,
+            "rh": 54,
+            "hi_shade_f": 107,
+            "hi_sun_f": 115,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "09:00",
+            "temp_c": 36.9,
+            "rh": 44,
+            "hi_shade_f": 109,
+            "hi_sun_f": 120,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "10:00",
+            "temp_c": 38.5,
+            "rh": 38,
+            "hi_shade_f": 110,
+            "hi_sun_f": 124,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "11:00",
+            "temp_c": 39.7,
+            "rh": 35,
+            "hi_shade_f": 113,
+            "hi_sun_f": 128,
+            "band_shade": "Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "12:00",
+            "temp_c": 40.0,
+            "rh": 40,
+            "hi_shade_f": 119,
+            "hi_sun_f": 134,
+            "band_shade": "Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "13:00",
+            "temp_c": 39.3,
+            "rh": 50,
+            "hi_shade_f": 126,
+            "hi_sun_f": 141,
+            "band_shade": "Extreme Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "14:00",
+            "temp_c": 39.2,
+            "rh": 47,
+            "hi_shade_f": 122,
+            "hi_sun_f": 135,
+            "band_shade": "Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "15:00",
+            "temp_c": 39.0,
+            "rh": 47,
+            "hi_shade_f": 122,
+            "hi_sun_f": 131,
+            "band_shade": "Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "16:00",
+            "temp_c": 37.8,
+            "rh": 58,
+            "hi_shade_f": 127,
+            "hi_sun_f": 134,
+            "band_shade": "Extreme Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "17:00",
+            "temp_c": 36.9,
+            "rh": 62,
+            "hi_shade_f": 126,
+            "hi_sun_f": 130,
+            "band_shade": "Extreme Danger",
+            "band_sun": "Extreme Danger"
+          },
+          {
+            "hour": "18:00",
+            "temp_c": 35.9,
+            "rh": 65,
+            "hi_shade_f": 123,
+            "hi_sun_f": 124,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "19:00",
+            "temp_c": 35.0,
+            "rh": 70,
+            "hi_shade_f": 123,
+            "hi_sun_f": 123,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "20:00",
+            "temp_c": 34.7,
+            "rh": 70,
+            "hi_shade_f": 121,
+            "hi_sun_f": 121,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "21:00",
+            "temp_c": 34.6,
+            "rh": 67,
+            "hi_shade_f": 117,
+            "hi_sun_f": 117,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "22:00",
+            "temp_c": 34.9,
+            "rh": 62,
+            "hi_shade_f": 114,
+            "hi_sun_f": 114,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          },
+          {
+            "hour": "23:00",
+            "temp_c": 34.3,
+            "rh": 62,
+            "hi_shade_f": 111,
+            "hi_sun_f": 111,
+            "band_shade": "Danger",
+            "band_sun": "Danger"
+          }
+        ],
+        "workable_windows": {
+          "heavy/sun": [
+            "05:00-08:00"
+          ],
+          "heavy/shade": [
+            "05:00-11:00"
+          ],
+          "moderate/sun": [
+            "05:00-09:00",
+            "21:00-22:00"
+          ],
+          "moderate/shade": [
+            "05:00-12:00",
+            "21:00-22:00"
+          ],
+          "light/sun": [
+            "05:00-10:00",
+            "18:00-22:00"
+          ],
+          "light/shade": [
+            "05:00-13:00",
+            "14:00-16:00",
+            "18:00-22:00"
+          ]
+        },
+        "method": "NWS heat index (Rothfusz) + solar add-on up to +15F (NWS: direct sun can raise HI by up to 15F)"
+      }
+    },
+    {
+      "n": 3,
+      "phase": "observe",
+      "tool": "check_legal_rules",
+      "args": {
+        "day": "2026-08-12"
+      },
+      "note": "Which legal rules apply on this date.",
+      "result": {
+        "day": "2026-08-12",
+        "pack": "uae-midday-break-2026",
+        "source": "https://www.wam.ae/en/article/c0memda-mohre-announces-return-occupational-heat-stress",
+        "midday_break_in_force": true,
+        "ban": "12:30-15:00 for direct-sun / open-area work",
+        "exemptions": {
+          "uninterruptible_technical": "Work that must continue uninterrupted for technical reasons (e.g. asphalt laying, concrete pouring where interruption or postponement is not feasible)",
+          "community_hazard_repair": "Work to prevent hazards or repair faults affecting the community (water supply, electricity, traffic, other essential public services)",
+          "authority_permit": "Activities requiring permits from competent government authorities due to their impact on public life and traffic"
+        },
+        "employer_duties": [
+          "Shaded areas during breaks and during exempted work",
+          "Cooling equipment such as fans",
+          "Adequate drinking water",
+          "Hydration supplements including salts (locally approved products)",
+          "Comfort facilities and first-aid equipment at the site"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "phase": "observe",
+      "tool": "assess_current_plan",
+      "args": {},
+      "note": "Score the plan as written.",
+      "result": {
+        "tasks": [
+          {
+            "task": "T1",
+            "as_written": "2026-08-12 09:00-14:00",
+            "segment": "2026-08-12 09:00-14:00",
+            "peak_effective_hi_f": 141.4,
+            "peak_effective_hi_c": 60.8,
+            "band_at_peak": "Extreme Danger",
+            "mean_effective_hi_f": 129.3,
+            "issues": [
+              "company_heat_limit",
+              "legal_midday_break"
+            ]
+          },
+          {
+            "task": "T2",
+            "as_written": "2026-08-12 10:00-14:00",
+            "segment": "2026-08-12 10:00-14:00",
+            "peak_effective_hi_f": 141.4,
+            "peak_effective_hi_c": 60.8,
+            "band_at_peak": "Extreme Danger",
+            "mean_effective_hi_f": 131.7,
+            "issues": [
+              "company_heat_limit",
+              "legal_midday_break"
+            ]
+          },
+          {
+            "task": "T6",
+            "as_written": "2026-08-12 11:00-14:00",
+            "segment": "2026-08-12 11:00-14:00",
+            "peak_effective_hi_f": 141.4,
+            "peak_effective_hi_c": 60.8,
+            "band_at_peak": "Extreme Danger",
+            "mean_effective_hi_f": 134.3,
+            "issues": [
+              "company_heat_limit",
+              "legal_midday_break"
+            ]
+          },
+          {
+            "task": "T3",
+            "as_written": "2026-08-12 13:00-16:00",
+            "segment": "2026-08-12 13:00-16:00",
+            "peak_effective_hi_f": 141.4,
+            "peak_effective_hi_c": 60.8,
+            "band_at_peak": "Extreme Danger",
+            "mean_effective_hi_f": 135.9,
+            "issues": [
+              "company_heat_limit",
+              "legal_midday_break"
+            ]
+          },
+          {
+            "task": "T5",
+            "as_written": "2026-08-12 15:00-17:00",
+            "segment": "2026-08-12 15:00-17:00",
+            "peak_effective_hi_f": 133.9,
+            "peak_effective_hi_c": 56.6,
+            "band_at_peak": "Extreme Danger",
+            "mean_effective_hi_f": 132.5,
+            "issues": [
+              "company_heat_limit"
+            ]
+          },
+          {
+            "task": "T4",
+            "as_written": "2026-08-12 08:00-14:00",
+            "segment": "2026-08-12 08:00-14:00",
+            "peak_effective_hi_f": 126.5,
+            "peak_effective_hi_c": 52.5,
+            "band_at_peak": "Extreme Danger",
+            "mean_effective_hi_f": 114.1,
+            "issues": [
+              "company_heat_limit"
+            ]
+          }
+        ],
+        "worker_hours_in_midday_break": 25.5,
+        "worker_hours_over_company_limit": 74.0
+      }
+    },
+    {
+      "n": 5,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T1",
+        "day": "2026-08-12"
+      },
+      "note": "Concrete pour, level 14 slab: look for a whole block today.",
+      "result": {
+        "task": "T1",
+        "day": "2026-08-12",
+        "split_considered": false,
+        "options": [],
+        "found": 0
+      }
+    },
+    {
+      "n": 6,
+      "phase": "act",
+      "tool": "request_hse_signoff",
+      "args": {
+        "task_id": "T1",
+        "kind": "limit_override",
+        "reason": "No slot within the company heat limit fits this uninterruptible task."
+      },
+      "note": "Cannot be split or made safe by timing alone: a human decides, crew is held on the least-hot slot.",
+      "result": {
+        "task": "T1",
+        "title": "Concrete pour, level 14 slab",
+        "crew": "C1",
+        "kind": "limit_override",
+        "reason": "No slot within the company heat limit fits this uninterruptible task.",
+        "exemption_claimed": "Work that must continue uninterrupted for technical reasons (e.g. asphalt laying, concrete pouring where interruption or postponement is not feasible)",
+        "proposal": {
+          "segments": [
+            [
+              10,
+              10
+            ]
+          ],
+          "segment": "2026-08-12 05:00-10:00",
+          "peak_effective_hi_f": 119.8,
+          "peak_effective_hi_c": 48.8,
+          "band_at_peak": "Danger",
+          "mean_effective_hi_f": 109.1,
+          "limit_f": 112,
+          "exceeds_limit_by_f": 7.8
+        },
+        "status": "pending",
+        "controls_if_approved": [
+          "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+          "Take the scheduled shade break each hour.",
+          "Work in pairs and check on each other.",
+          "Supervisor checks every worker at each break.",
+          "Shaded areas during breaks and during exempted work",
+          "Cooling equipment such as fans",
+          "Adequate drinking water",
+          "Hydration supplements including salts (locally approved products)",
+          "Comfort facilities and first-aid equipment at the site"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T2",
+        "day": "2026-08-12"
+      },
+      "note": "Rebar tying, level 15: look for a whole block today.",
+      "result": {
+        "task": "T2",
+        "day": "2026-08-12",
+        "split_considered": false,
+        "options": [],
+        "found": 0
+      }
+    },
+    {
+      "n": 8,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T2",
+        "day": "2026-08-12",
+        "allow_split": true
+      },
+      "note": "No whole block fits; try two shorter blocks.",
+      "result": {
+        "task": "T2",
+        "day": "2026-08-12",
+        "split_considered": true,
+        "options": [],
+        "found": 0
+      }
+    },
+    {
+      "n": 9,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T2",
+        "day": "2026-08-13",
+        "allow_split": true
+      },
+      "note": "Nothing safe today; check tomorrow.",
+      "result": {
+        "task": "T2",
+        "day": "2026-08-13",
+        "split_considered": true,
+        "options": [
+          {
+            "segments": [
+              [
+                58,
+                8
+              ]
+            ],
+            "score": 106.0,
+            "segment": "2026-08-13 05:00-09:00",
+            "peak_effective_hi_f": 109.7,
+            "peak_effective_hi_c": 43.2,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 101.0
+          }
+        ],
+        "found": 1
+      }
+    },
+    {
+      "n": 10,
+      "phase": "act",
+      "tool": "schedule_task",
+      "args": {
+        "task_id": "T2",
+        "segments": [
+          [
+            58,
+            8
+          ]
+        ]
+      },
+      "note": "Move to 2026-08-13 05:00-09:00.",
+      "result": {
+        "ok": true,
+        "task": "T2",
+        "status": "moved_to_next_day",
+        "when": [
+          "2026-08-13 05:00-09:00"
+        ]
+      }
+    },
+    {
+      "n": 11,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T6",
+        "day": "2026-08-12"
+      },
+      "note": "Roof waterproofing membrane: look for a whole block today.",
+      "result": {
+        "task": "T6",
+        "day": "2026-08-12",
+        "split_considered": false,
+        "options": [
+          {
+            "segments": [
+              [
+                10,
+                6
+              ]
+            ],
+            "score": 109.6,
+            "segment": "2026-08-12 05:00-08:00",
+            "peak_effective_hi_f": 107.5,
+            "peak_effective_hi_c": 41.9,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 103.6
+          }
+        ],
+        "found": 1
+      }
+    },
+    {
+      "n": 12,
+      "phase": "act",
+      "tool": "schedule_task",
+      "args": {
+        "task_id": "T6",
+        "segments": [
+          [
+            10,
+            6
+          ]
+        ]
+      },
+      "note": "Coolest feasible option near the preferred time (2026-08-12 05:00-08:00).",
+      "result": {
+        "ok": true,
+        "task": "T6",
+        "status": "scheduled",
+        "when": [
+          "2026-08-12 05:00-08:00"
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T3",
+        "day": "2026-08-12"
+      },
+      "note": "Facade panel installation: look for a whole block today.",
+      "result": {
+        "task": "T3",
+        "day": "2026-08-12",
+        "split_considered": false,
+        "options": [],
+        "found": 0
+      }
+    },
+    {
+      "n": 14,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T3",
+        "day": "2026-08-12",
+        "allow_split": true
+      },
+      "note": "No whole block fits; try two shorter blocks.",
+      "result": {
+        "task": "T3",
+        "day": "2026-08-12",
+        "split_considered": true,
+        "options": [],
+        "found": 0
+      }
+    },
+    {
+      "n": 15,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T3",
+        "day": "2026-08-13",
+        "allow_split": true
+      },
+      "note": "Nothing safe today; check tomorrow.",
+      "result": {
+        "task": "T3",
+        "day": "2026-08-13",
+        "split_considered": true,
+        "options": [
+          {
+            "segments": [
+              [
+                58,
+                6
+              ]
+            ],
+            "score": 106.1,
+            "segment": "2026-08-13 05:00-08:00",
+            "peak_effective_hi_f": 102.2,
+            "peak_effective_hi_c": 39.0,
+            "band_at_peak": "Extreme Caution",
+            "mean_effective_hi_f": 98.1
+          },
+          {
+            "segments": [
+              [
+                59,
+                6
+              ]
+            ],
+            "score": 107.9,
+            "segment": "2026-08-13 05:30-08:30",
+            "peak_effective_hi_f": 109.7,
+            "peak_effective_hi_c": 43.2,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 100.4
+          },
+          {
+            "segments": [
+              [
+                60,
+                6
+              ]
+            ],
+            "score": 109.7,
+            "segment": "2026-08-13 06:00-09:00",
+            "peak_effective_hi_f": 109.7,
+            "peak_effective_hi_c": 43.2,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 102.7
+          }
+        ],
+        "found": 4
+      }
+    },
+    {
+      "n": 16,
+      "phase": "act",
+      "tool": "schedule_task",
+      "args": {
+        "task_id": "T3",
+        "segments": [
+          [
+            58,
+            6
+          ]
+        ]
+      },
+      "note": "Move to 2026-08-13 05:00-08:00.",
+      "result": {
+        "ok": true,
+        "task": "T3",
+        "status": "moved_to_next_day",
+        "when": [
+          "2026-08-13 05:00-08:00"
+        ]
+      }
+    },
+    {
+      "n": 17,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T5",
+        "day": "2026-08-12"
+      },
+      "note": "Material handling and site cleanup: look for a whole block today.",
+      "result": {
+        "task": "T5",
+        "day": "2026-08-12",
+        "split_considered": false,
+        "options": [
+          {
+            "segments": [
+              [
+                10,
+                4
+              ]
+            ],
+            "score": 111.7,
+            "segment": "2026-08-12 05:00-07:00",
+            "peak_effective_hi_f": 102.2,
+            "peak_effective_hi_c": 39.0,
+            "band_at_peak": "Extreme Caution",
+            "mean_effective_hi_f": 101.7
+          },
+          {
+            "segments": [
+              [
+                11,
+                4
+              ]
+            ],
+            "score": 112.5,
+            "segment": "2026-08-12 05:30-07:30",
+            "peak_effective_hi_f": 107.5,
+            "peak_effective_hi_c": 41.9,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 103.0
+          },
+          {
+            "segments": [
+              [
+                12,
+                4
+              ]
+            ],
+            "score": 113.3,
+            "segment": "2026-08-12 06:00-08:00",
+            "peak_effective_hi_f": 107.5,
+            "peak_effective_hi_c": 41.9,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 104.3
+          }
+        ],
+        "found": 5
+      }
+    },
+    {
+      "n": 18,
+      "phase": "act",
+      "tool": "schedule_task",
+      "args": {
+        "task_id": "T5",
+        "segments": [
+          [
+            10,
+            4
+          ]
+        ]
+      },
+      "note": "Coolest feasible option near the preferred time (2026-08-12 05:00-07:00).",
+      "result": {
+        "ok": true,
+        "task": "T5",
+        "status": "scheduled",
+        "when": [
+          "2026-08-12 05:00-07:00"
+        ]
+      }
+    },
+    {
+      "n": 19,
+      "phase": "plan",
+      "tool": "find_slots",
+      "args": {
+        "task_id": "T4",
+        "day": "2026-08-12"
+      },
+      "note": "Drywall, levels 3-4 (indoors): look for a whole block today.",
+      "result": {
+        "task": "T4",
+        "day": "2026-08-12",
+        "split_considered": false,
+        "options": [
+          {
+            "segments": [
+              [
+                10,
+                12
+              ]
+            ],
+            "score": 108.4,
+            "segment": "2026-08-12 05:00-11:00",
+            "peak_effective_hi_f": 110.5,
+            "peak_effective_hi_c": 43.6,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 105.4
+          },
+          {
+            "segments": [
+              [
+                11,
+                12
+              ]
+            ],
+            "score": 108.7,
+            "segment": "2026-08-12 05:30-11:30",
+            "peak_effective_hi_f": 112.7,
+            "peak_effective_hi_c": 44.8,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 106.2
+          },
+          {
+            "segments": [
+              [
+                12,
+                12
+              ]
+            ],
+            "score": 109.1,
+            "segment": "2026-08-12 06:00-12:00",
+            "peak_effective_hi_f": 112.7,
+            "peak_effective_hi_c": 44.8,
+            "band_at_peak": "Danger",
+            "mean_effective_hi_f": 107.1
+          }
+        ],
+        "found": 5
+      }
+    },
+    {
+      "n": 20,
+      "phase": "act",
+      "tool": "schedule_task",
+      "args": {
+        "task_id": "T4",
+        "segments": [
+          [
+            10,
+            12
+          ]
+        ]
+      },
+      "note": "Coolest feasible option near the preferred time (2026-08-12 05:00-11:00).",
+      "result": {
+        "ok": true,
+        "task": "T4",
+        "status": "scheduled",
+        "when": [
+          "2026-08-12 05:00-11:00"
+        ]
+      }
+    },
+    {
+      "n": 21,
+      "phase": "act",
+      "tool": "draft_crew_notice",
+      "args": {
+        "crew": "C1"
+      },
+      "note": "Notice by crew code only.",
+      "result": {
+        "crew": "C1",
+        "text": "Crew C1: work plan from Shade\n- 2026-08-12 05:00-10:00: Concrete pour, level 14 slab (waiting for HSE approval). Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+        "items": [
+          {
+            "task": "Concrete pour, level 14 slab",
+            "when": "2026-08-12 05:00-10:00",
+            "status": "pending_hse",
+            "heat_band_at_peak": "Danger",
+            "controls": [
+              "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+              "Take the scheduled shade break each hour.",
+              "Work in pairs and check on each other.",
+              "Supervisor checks every worker at each break."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 22,
+      "phase": "act",
+      "tool": "draft_crew_notice",
+      "args": {
+        "crew": "C2"
+      },
+      "note": "Notice by crew code only.",
+      "result": {
+        "crew": "C2",
+        "text": "Crew C2: work plan from Shade\n- 2026-08-12 05:00-07:00: Material handling and site cleanup. Heat band: Extreme Caution.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n- 2026-08-13 05:00-09:00: Rebar tying, level 15. Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+        "items": [
+          {
+            "task": "Material handling and site cleanup",
+            "when": "2026-08-12 05:00-07:00",
+            "status": "scheduled",
+            "heat_band_at_peak": "Extreme Caution",
+            "controls": [
+              "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+              "Take the scheduled shade break each hour.",
+              "Work in pairs and check on each other."
+            ]
+          },
+          {
+            "task": "Rebar tying, level 15",
+            "when": "2026-08-13 05:00-09:00",
+            "status": "moved_to_next_day",
+            "heat_band_at_peak": "Danger",
+            "controls": [
+              "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+              "Take the scheduled shade break each hour.",
+              "Work in pairs and check on each other.",
+              "Supervisor checks every worker at each break."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 23,
+      "phase": "act",
+      "tool": "draft_crew_notice",
+      "args": {
+        "crew": "C3"
+      },
+      "note": "Notice by crew code only.",
+      "result": {
+        "crew": "C3",
+        "text": "Crew C3: work plan from Shade\n- 2026-08-12 05:00-08:00: Roof waterproofing membrane. Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\n- 2026-08-13 05:00-08:00: Facade panel installation. Heat band: Extreme Caution.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+        "items": [
+          {
+            "task": "Roof waterproofing membrane",
+            "when": "2026-08-12 05:00-08:00",
+            "status": "scheduled",
+            "heat_band_at_peak": "Danger",
+            "controls": [
+              "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+              "Take the scheduled shade break each hour.",
+              "Work in pairs and check on each other.",
+              "Supervisor checks every worker at each break."
+            ]
+          },
+          {
+            "task": "Facade panel installation",
+            "when": "2026-08-13 05:00-08:00",
+            "status": "moved_to_next_day",
+            "heat_band_at_peak": "Extreme Caution",
+            "controls": [
+              "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+              "Take the scheduled shade break each hour.",
+              "Work in pairs and check on each other."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "phase": "act",
+      "tool": "draft_crew_notice",
+      "args": {
+        "crew": "C4"
+      },
+      "note": "Notice by crew code only.",
+      "result": {
+        "crew": "C4",
+        "text": "Crew C4: work plan from Shade\n- 2026-08-12 05:00-11:00: Drywall, levels 3-4 (indoors). Heat band: Danger.\n    * Drink a cup of water every 15-20 minutes, even if not thirsty.\n    * Take the scheduled shade break each hour.\n    * Work in pairs and check on each other.\n    * Supervisor checks every worker at each break.\nRest areas: shade, fans, drinking water and salts are provided on site. Report dizziness, cramps or confusion to your supervisor at once.",
+        "items": [
+          {
+            "task": "Drywall, levels 3-4 (indoors)",
+            "when": "2026-08-12 05:00-11:00",
+            "status": "scheduled",
+            "heat_band_at_peak": "Danger",
+            "controls": [
+              "Drink a cup of water every 15-20 minutes, even if not thirsty.",
+              "Take the scheduled shade break each hour.",
+              "Work in pairs and check on each other.",
+              "Supervisor checks every worker at each break."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 25,
+      "phase": "verify",
+      "tool": "verify_plan",
+      "args": {},
+      "note": "Re-check every block against every rule.",
+      "result": {
+        "ok": true,
+        "violations": [],
+        "unplanned": []
+      }
+    }
+  ]
+}
